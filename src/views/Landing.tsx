@@ -83,6 +83,15 @@ export default function Landing(props: Props) {
       <div className="button-row"><button className="button button-primary button-large" onClick={start}>{props.hasOwn ? `Abrir ${own}` : 'Crear mi taller'}</button><button className="button button-large" onClick={() => props.onDemo(guide)}>Explorar la demo</button></div>
     </section>
 
+    <footer className="landing-foot">
+      <p>© 2026 David Fraga Mosquera. Todos los derechos reservados.</p>
+      <nav aria-label="Sobre el proyecto">
+        <a href="https://github.com/DavidFragaMosquera/atopei" target="_blank" rel="noreferrer">Código en GitHub</a>
+        <a href="https://github.com/DavidFragaMosquera/atopei/blob/main/LICENSE" target="_blank" rel="noreferrer">Licencia</a>
+        <a href="./terceros.txt" target="_blank" rel="noreferrer">Componentes de terceros</a>
+      </nav>
+    </footer>
+
     {counting && <Suspense fallback={null}><CounterDialog autoExample useLabel={(count) => `Registrar ${sheets(count)} en la demo`} onClose={() => setCounting(false)} onUse={props.onCounted} /></Suspense>}
     {confirm && <Dialog title="¿Empezar otro taller?" onClose={() => setConfirm(false)}><p>El nuevo sustituirá a {own}, con su plano, su material y su historial. Si quieres conservarlo, ábrelo y descarga una copia desde Ajustes.</p><div className="button-row"><button className="button button-danger" onClick={() => { setConfirm(false); create() }}>Empezar otro</button><button className="button" onClick={() => setConfirm(false)}>Cancelar</button></div></Dialog>}
   </div>

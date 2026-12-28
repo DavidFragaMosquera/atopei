@@ -122,6 +122,7 @@ export function PhotoView({ photo, top, bottom, sheets, total, onTap, onDrag, on
       {a && !b && hover && <line className="rubber" x1={a.x} y1={a.y} x2={hover.x} y2={hover.y} />}
       {[a, b].map((point, index) => point && <g key={index} className="cross"><path d={`M${point.x - 30} ${point.y}h60`} /><circle cx={point.x - HANDLE} cy={point.y} r={7} /></g>)}
     </svg>
+    {view.k === 1 && <p className="zoom-hint"><span className="touch-only">Pellizca para ampliar</span><span className="mouse-only">Usa la rueda o el botón + para ampliar</span></p>}
     <div className="map-controls"><button type="button" aria-label="Acercar" onClick={() => setView(zoom(view, view.k * 1.6, { x: size.width / 2, y: size.height / 2 }))}>+</button><button type="button" aria-label="Alejar" onClick={() => setView(zoom(view, view.k / 1.6, { x: size.width / 2, y: size.height / 2 }))}>−</button></div>
   </div>
 }

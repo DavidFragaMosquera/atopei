@@ -111,7 +111,7 @@ export default function CounterDialog({ autoExample, registered, useLabel, onUse
     </div> : <div className="counter">
       <PhotoView photo={photo} top={top} bottom={bottom} sheets={sheets.slice(0, shown)} total={sheets.length} onTap={tap} onDrag={(which, point) => moving(which, point)} onDrop={(which, point) => { moving(which, point); void count(which === 'top' ? point : top!, which === 'top' ? bottom! : point) }} />
       <div className="counter-side">
-        {!top || !bottom ? <div className="counter-step"><strong>{top ? 'Ahora, el borde de abajo de la última chapa' : 'Toca el borde de arriba de la primera chapa'}</strong><p>Elige una zona nítida y sin reflejos. Puedes ampliar la foto.</p></div> : <>
+        {!top || !bottom ? <div className="counter-step"><strong>{top ? 'Ahora, el borde de abajo de la última chapa' : 'Toca el borde de arriba de la primera chapa'}</strong><p>Elige una zona nítida y sin reflejos.</p></div> : <>
           <div className="loupes">
             <Loupe label="Arriba" photo={photo} point={top} zoomHeight={zoomHeight} onMove={(point) => moving('top', point)} onRelease={(point) => { moving('top', point); void count(point, bottom) }} />
             <Loupe label="Abajo" photo={photo} point={bottom} zoomHeight={zoomHeight} onMove={(point) => moving('bottom', point)} onRelease={(point) => { moving('bottom', point); void count(top, point) }} />

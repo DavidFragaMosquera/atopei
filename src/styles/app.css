@@ -425,6 +425,7 @@ main > .view { width: 100%; flex: none; }
 .photo-view img, .loupe img { position: absolute; max-width: none; pointer-events: none; }
 .photo-view svg { position: absolute; inset: 0; pointer-events: none; }
 .photo-view .map-controls button { font-size: 26px; text-align: center; }
+.zoom-hint { position: absolute; top: 10px; left: 10px; margin: 0; padding: 4px 10px; background: #000a; color: #fff; font-size: 14px; pointer-events: none; }
 .mark-even { stroke: var(--signal); }
 .mark-odd { stroke: #35c8ff; }
 .photo-view text { fill: #fff; stroke: #000; stroke-width: 4; paint-order: stroke; font: 600 17px var(--condensed); }
@@ -441,6 +442,7 @@ main > .view { width: 100%; flex: none; }
 .notice-good { background: #dcf1e3; }
 .segmented button:disabled { color: var(--line-strong); }
 @media (pointer: fine) { .touch-only { display: none; } }
+@media not all and (pointer: fine) { .mouse-only { display: none; } }
 @media (max-width: 860px) {
   .dialog-wide { width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0; }
   .dialog-wide .dialog-body { padding: 6px 14px 16px; gap: 8px; }
@@ -532,6 +534,10 @@ main > .view { width: 100%; flex: none; }
 .landing-close p { max-width: 56ch; color: #c9d5df; font-size: 18px; }
 .landing-close .button:not(.button-primary) { background: none; color: #fff; border-color: #fff; }
 .landing-close .button-primary { background: var(--signal); border-color: var(--signal); color: var(--ink); }
+.landing-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; padding: 22px clamp(16px, 3vw, 44px); background: var(--ink); border-top: 1px solid #ffffff2b; color: #c9d5df; font-size: 14px; }
+.landing-foot nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.landing-foot a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.landing-foot a:hover { color: #fff; }
 
 /* Selector de material */
 .material-pick h3 { font-size: 16px; font-weight: 500; }
