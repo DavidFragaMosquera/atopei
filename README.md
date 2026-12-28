@@ -10,6 +10,8 @@
 
 Plano interactivo para localizar, mover y contar el material de un taller de corte láser.
 
+**[Probar la demo](https://atopei.vercel.app/)**, sin registro ni instalación.
+
 [![Comprobar](https://github.com/DavidFragaMosquera/atopei/actions/workflows/comprobar.yml/badge.svg)](https://github.com/DavidFragaMosquera/atopei/actions/workflows/comprobar.yml)
 [![Licencia: derechos reservados](https://img.shields.io/badge/licencia-todos%20los%20derechos%20reservados-14283a)](LICENSE)
 

@@ -8,6 +8,8 @@
 
 An interactive floor plan to find, move and count stock in a laser cutting workshop.
 
+**[Try the live demo](https://atopei.vercel.app/)** (in Spanish), no sign-up, nothing to install.
+
 [Español](README.md) · [Architecture (Spanish)](docs/ARQUITECTURA.md) · [Roadmap (Spanish)](docs/HOJA-DE-RUTA.md)
 
 ![Finding a sheet pack, moving it and counting a stack from a photo](docs/demo.gif)
