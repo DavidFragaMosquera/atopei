@@ -1,0 +1,22 @@
+# Dependencias y compilación
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.vite/
+vite.config.ts.timestamp-*
+
+# Variables de entorno y claves: nunca se suben
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Despliegue
+.vercel/
+
+# Registros y archivos del sistema
+*.log
+.DS_Store
+Thumbs.db
