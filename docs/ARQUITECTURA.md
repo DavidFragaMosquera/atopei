@@ -87,7 +87,7 @@ sequenceDiagram
 ## Seguridad y privacidad
 
 - No hay secretos ni variables de entorno: nada que filtrar al publicar.
-- La app no envía datos a terceros. `vercel.json` lo refuerza con una política de contenido que solo permite el propio dominio.
+- Los talleres y las fotos no salen del dispositivo. La versión publicada cuenta las visitas con Vercel Web Analytics, sin cookies. `vercel.json` aplica una política de contenido que solo permite el propio dominio.
 - Los datos quedan en el navegador de cada persona. Cualquiera con acceso a ese equipo puede verlos.
 - Una copia de seguridad se valida antes de restaurarla: origen, versión, tamaño y coherencia básica.
 

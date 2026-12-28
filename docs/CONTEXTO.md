@@ -154,7 +154,7 @@ React 18, TypeScript y Vite. Sin librerías de interfaz ni de gráficos: el plan
 | `src/ui` | Piezas comunes |
 
 - Las reglas viven en `data/stock.ts` (material) y `map/layout.ts` (plano). Son funciones puras que devuelven el estado nuevo o un error explicado. **La interfaz no modifica datos por su cuenta.** Así se podrán pasar a un servidor.
-- Los datos se guardan en `localStorage`, y cada navegador tiene los suyos: `atopei-store` (taller propio), `atopei-demo`, `atopei-workspace` (cuál está abierto), `atopei-guide` y `atopei-emergency-backup`. Lo guardado con nombres anteriores de la app se trae solo al abrir.
+- Los datos se guardan en `localStorage`, y cada navegador tiene los suyos: `atopei-store` (taller propio), `atopei-demo`, `atopei-workspace` (cuál está abierto), `atopei-guide` y `atopei-emergency-backup`.
 - Los pasos de la guía están en `src/guide.ts`. El plano a partir de preguntas, en `map/generate.ts`.
 - `migrateStore` pone al día datos antiguos. Cualquier cambio de formato pasa por ahí, con su test.
 - El motor de conteo (`counter/stackCounter.ts`) no depende de la interfaz. Nació en una app móvil anterior y tiene sus propios tests.
